@@ -7,9 +7,9 @@
 | CIF | 17001078 |
 | Brand | Hanul Haiducilor |
 | Career | https://mediere.anofm.ro/app/module/mediere/jobs |
-| LastScraped | 2026-12-10 |
+| LastScraped | 2026-12-11 |
 
-## Jobs (5)
+## Jobs (6)
 
 ### FEMEIE DE SERVICIU
 
@@ -17,6 +17,12 @@
 - **Location**: PITESTI
 - **Work Mode**: on-site
 - **Tags**: restaurante, pclm, cu-norma-intreaga, cu-durata-nedeterminata, sediu, primar-fara-studii, experienta-putina-mai-putin-de-3-ani
+- **Status**: scraped
+
+### Femeie De Serviciu
+
+- **URL**: [https://www.jobrapid.ro/locuri-de-munca/femeie-de-serviciu-in-pitesti-1733391.html](https://www.jobrapid.ro/locuri-de-munca/femeie-de-serviciu-in-pitesti-1733391.html)
+- **Location**: Piteşti
 - **Status**: scraped
 
 ### FEMEIE DE SERVICIU
@@ -46,4 +52,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-10T22:00:29Z_
+_Generated at 2026-12-11T22:56:11Z_
