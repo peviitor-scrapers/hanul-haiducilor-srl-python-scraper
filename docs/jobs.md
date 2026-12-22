@@ -7,7 +7,7 @@
 | CIF | 17001078 |
 | Brand | Hanul Haiducilor |
 | Career | https://mediere.anofm.ro/app/module/mediere/jobs |
-| LastScraped | 2026-12-21 |
+| LastScraped | 2026-12-22 |
 
 ## Jobs (5)
 
@@ -46,4 +46,4 @@
 - **Status**: scraped
 
 ---
-_Generated at 2026-12-21T14:23:17Z_
+_Generated at 2026-12-22T13:34:09Z_
